@@ -1,6 +1,16 @@
 Hello if you are here there's really nothing here. You can look at my folder to see some icons that you can probably just get for ACO decals or something.
 
+Personal Icons:
+
 <img src="AerialCampaignOperations/Icons/LOGO_PersonalRei.png" alt="Rei's Logo" width="200"> <img src="AerialCampaignOperations/Icons/LOGO_PersonalEve.png" alt="Eve's Logo" width="200"> <img src="AerialCampaignOperations/Icons/LOGO_PersonalChie.png" alt="Chie's Logo" width="200">
+
+Squadron Icons:
+
+<img src="AerialCampaignOperations/Icons/LOGO_SquadronManticore.png" alt="Manticore Squadron Logo" width="200">
+
+Garden Icons:
+
+<img src="AerialCampaignOperations/Icons/LOGO_GardenWires.png" alt="Garden of Wires Logo" width="100"> <img src="AerialCampaignOperations/Icons/LOGO_GardenEquilibrium.png" alt="Garden of Equilibrium Logo" width="100"> <img src="AerialCampaignOperations/Icons/LOGO_GardenInstinct.png" alt="Garden of Instinct Logo" width="100"> <img src="AerialCampaignOperations/Icons/LOGO_GardenCelerity.png" alt="Garden of Celerity Logo" width="100"> <img src="AerialCampaignOperations/Icons/LOGO_GardenClouds.png" alt="Garden of Clouds Logo" width="100"> <img src="AerialCampaignOperations/Icons/LOGO_GardenMana.png" alt="Garden of Mana Logo" width="100"> <img src="AerialCampaignOperations/Icons/LOGO_GardenTides.png" alt="Garden of Tides Logo" width="100"> <img src="AerialCampaignOperations/Icons/LOGO_GardenValor.png" alt="Garden of Valor Logo" width="100">
 
 Most important part though:
 
