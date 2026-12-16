@@ -1,4 +1,5 @@
 Hello if you are here there's really nothing here. You can look at my folder to see some icons that you can probably just get for ACO decals or something.
+If you want to use them as a decal/roundel right click them and use "Open Image in a new tab"!!
 
 Personal Icons:
 
